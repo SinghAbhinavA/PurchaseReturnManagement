@@ -1,0 +1,47 @@
+[
+  {
+    "location": "INAPHYD00384",
+    "products": [
+      {
+        "product": "DOLO0058",
+        "batches": [
+          {
+            "batch": "ABHI-1145654084",
+            "returnQuantity": "10"
+          },
+          {
+            "batch": "ABHIEXPIRYINVOICE-1145654086",
+            "returnQuantity": "15"
+          },
+          {
+            "batch": "ABHIEXPIRYBATCH-1145654088",
+            "returnQuantity": "5"
+          }
+        ]
+      }
+	  ]
+	  },
+      {	  "location": "INAPHYD00384",
+	      "products": [
+	        {
+	          "product": "BOOS0010 - BOOSTIM LB 375MG TAB",
+	          "batches": [
+	            {
+	              "batch": "ABHI-1145654085",
+	              "returnQuantity": "10"
+	            },
+	            {
+	              "batch": "ABHIEXPIRYBATCH-1145654089",
+	              "returnQuantity": "15"
+	            },
+	            {
+	              "batch": "ABHIEXPIRYINVOICE-1145654087",
+	              "returnQuantity": "5"
+	            }
+	          ]
+	        }
+        ]
+      }
+    
+  
+]

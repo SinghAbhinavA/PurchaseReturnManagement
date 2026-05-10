@@ -1,0 +1,17 @@
+# Project structure for PurchaseReturnManagement
+
+PurchaseReturnManagement/
+├── pom.xml
+├── src/
+│   ├── main/
+│   │   └── java/
+│   │       ├── abstractomponent/
+│   │       └── pages/
+│   └── test/
+│       └── java/
+│           ├── data/
+│           ├── testcomponent/
+│           └── tests/
+├── reports/
+├── testSuites/
+

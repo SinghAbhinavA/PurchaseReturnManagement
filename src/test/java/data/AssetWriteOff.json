@@ -1,0 +1,30 @@
+[
+    {
+        "locationID": "INTGHYDNS010",
+        "segment": "Retail",
+		"assetType": "Leasehold",
+		"filePath": "/home/developer/Pictures/Screenshots/AppLaunchLogo.sikuli/AppLaunchLogo.png",
+        "assetID": "LHL",
+        "scrapItem": "ACRY0021",
+        "scrapValue": "10"
+       
+    },
+    {
+		"locationID": "INTGHYDNS010",
+		      "segment": "Retail",
+			  "assetType": "Leasehold",	
+			  "filePath": "/home/developer/Pictures/Screenshots/AppLaunchLogo.sikuli/AppLaunchLogo.png",	     
+		      "assetID": "BUO",
+		      "scrapItem": "ACRY0021",
+		      "scrapValue": "10"
+    },
+    {
+		"locationID": "INAPHYD00384",
+		      "segment": "Retail",
+			  "assetType": "Tangible",	
+			  "filePath": "/home/developer/Pictures/Screenshots/AppLaunchLogo.sikuli/AppLaunchLogo.png",
+		      "assetID": "PMO",
+		      "scrapItem": "ACRY0021",
+		      "scrapValue": "10"
+    }
+]

@@ -1,0 +1,32 @@
+[
+    {
+        "locationID": "INTGHYDNS010",
+        "empID": "MED0111165",
+        "iaProductID": "IA1S0001",
+        "barcode": "260",
+        "segment": "Retail",
+        "serviceID": "ACIN003S",
+        "orderNumber": "OTG",
+        "serviceQty": "1"
+    },
+    {
+        "locationID": "INTGHYDNS010",
+        "empID": "MED0111165",
+        "iaProductID": "IA1S0003",
+        "barcode": "260",
+        "segment": "Wholesale",
+        "serviceID": "ACIN003S",
+        "orderNumber": "OTG",
+        "serviceQty": "1"
+    },
+    {
+        "locationID": "INAPHYD00384",
+		"empID": "MED0111165",
+        "iaProductID": "122D0001",
+        "barcode": "260",
+        "segment": "Retail",
+        "serviceID": "CANV001S",
+        "orderNumber": "OTG",
+        "serviceQty": "1"
+    }
+]
